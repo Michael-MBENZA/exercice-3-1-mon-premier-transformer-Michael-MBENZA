@@ -1,0 +1,13 @@
+1. MON ANALYSE COMPARATIVE (Scénarios A et B) :
+Dans le Scénario A (Déterministe),
+ on voit tout de suite les limites de la sécurité absolue. Même si la phrase est grammaticalement impeccable,
+ elle est très plate et tourne vite en rond. 
+En choisissant mécaniquement le mot le plus probable à chaque fois, le modèle se répète et nous sort deux fois "artificial intelligence" à quelques mots d'intervalle. 
+C'est propre, mais sans aucune âme.
+
+Dans le Scénario B (Créatif),
+ c'est l'extrême inverse : le texte devient bien plus intéressant et vivant.
+L'IA va chercher des concepts cool comme l'entrepreneuriat ou la robotique. 
+Le problème, c'est qu'avec une température élevée (1.3), le modèle s'emballe.
+Il commence à faire des fautes de frappe (le mot collé "innovationlike"), des répétitions un peu bêtes("robotics and robots")
+et finit par divaguer (halluciner) en reliant bizarrement les robots à la gestion des petites entreprises.
